@@ -3,4 +3,4 @@
 * ### [Настройка профиля](https://github.com/Stranik2504/FitnessAppWiki/wiki/Профиль-пользователя)
 * ### [Трекинг, рекомендации и показатели](https://github.com/Stranik2504/FitnessAppWiki/wiki/Трекинг-и-показатели)
 * ### [Библиотека упражнений](https://github.com/Stranik2504/FitnessAppWiki/wiki/Библиотека-упражнений)
-* ### [Календарь](https://github.com/Stranik2504/FitnessAppWiki/wiki/Рекомендации)
+* ### [Календарь](https://github.com/Stranik2504/FitnessAppWiki/wiki/Календарь)
