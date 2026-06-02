@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Stranik2504/FitnessAppWiki/wiki)
 * ### [Начало работы](https://github.com/Stranik2504/FitnessAppWiki/wiki/Начало-работы)
 * ### [Настройка профиля](https://github.com/Stranik2504/FitnessAppWiki/wiki/Профиль-пользователя)
-* ### [Трекинг и показатели](https://github.com/Stranik2504/FitnessAppWiki/wiki/Трекинг-и-показатели)
+* ### [Трекинг, рекомендации и показатели](https://github.com/Stranik2504/FitnessAppWiki/wiki/Трекинг-и-показатели)
 * ### [Библиотека упражнений](https://github.com/Stranik2504/FitnessAppWiki/wiki/Библиотека-упражнений)
 * ### [Рекомендации](https://github.com/Stranik2504/FitnessAppWiki/wiki/Рекомендации)
