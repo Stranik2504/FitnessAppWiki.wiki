@@ -12,4 +12,5 @@
 * **ОС:** Android 8.0 и выше.
 * **Доступы:** интернет-соединение, физическая активность.
 
-<img width="412" height="892" alt="Главный экран" src="https://github.com/user-attachments/assets/e954e1cc-147f-432c-bad5-a01149a4faf8" />
+<img width="617" height="1280" alt="reg1" src="https://github.com/user-attachments/assets/be7ef6ca-6f4f-4f51-b6d1-e5e75b879ea4" />
+<img width="735" height="1280" alt="reg2" src="https://github.com/user-attachments/assets/042ed2da-5eb7-4e51-849d-4413af21e990" />
